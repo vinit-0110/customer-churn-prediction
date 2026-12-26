@@ -1,0 +1,46 @@
+rank,feature,mean_absolute_shap,mean_shap,typical_direction
+1,IsMonthToMonth,0.4565409557292954,-0.11821932190001516,Higher values increase predicted risk
+2,tenure,0.36841282272402404,-0.10242320884620935,Higher values decrease predicted risk
+3,HasLongTermContract,0.2705557706823508,-0.047407118099974783,Higher values decrease predicted risk
+4,InternetService_Fiber optic,0.24410320657724294,-0.0357927558795661,Higher values increase predicted risk
+5,MonthlyCharges,0.2307668478721887,-0.02983716601911524,Higher values increase predicted risk
+6,PaymentMethod_Electronic check,0.18336977306119745,-0.012477093667819981,Higher values increase predicted risk
+7,OnlineSecurity_No,0.17730532330188706,-0.019525703983948775,Higher values increase predicted risk
+8,TechSupport_No,0.1745745772735877,-0.015529346776459315,Higher values increase predicted risk
+9,PaperlessBilling_Yes,0.16761537904743826,-0.0074302314333864585,Higher values increase predicted risk
+10,TenureGroup_0-12m,0.15049512900360898,-0.017191479427988408,Higher values increase predicted risk
+11,TotalCharges,0.12453491303230876,-0.040587581053069366,Higher values decrease predicted risk
+12,MultipleLines_No,0.09419680971452951,0.004076063053443138,Higher values decrease predicted risk
+13,StreamingTV_Yes,0.07483349882516613,-0.0029538767947416655,Higher values increase predicted risk
+14,Dependents_Yes,0.07405709286261052,-0.020608446987559953,Higher values decrease predicted risk
+15,InternetService_DSL,0.051151706509861714,-0.007112424239756942,Higher values decrease predicted risk
+16,StreamingMovies_Yes,0.04692408377582499,-0.0007165323327575613,Higher values increase predicted risk
+17,OnlineBackup_No,0.046074567492510966,-0.003263388029162783,Higher values increase predicted risk
+18,SeniorCitizen,0.039547848482997396,-0.006481294699917511,Higher values increase predicted risk
+19,TenureGroup_49+m,0.03539681248579067,-0.0023863606836680637,Higher values decrease predicted risk
+20,MultipleLines_Yes,0.034498178228288844,0.0007664340553795043,Higher values increase predicted risk
+21,OnlineSecurity_Yes,0.03232283537723712,0.0012099615386222092,Higher values decrease predicted risk
+22,TenureGroup_25-48m,0.03044227800836258,-0.00010586104460761098,Higher values decrease predicted risk
+23,ServiceCount,0.02784157122698167,-0.0008283216733926937,Higher values increase predicted risk
+24,PaymentMethod_Mailed check,0.02756013910331296,-0.002118815076102072,Higher values decrease predicted risk
+25,gender_Male,0.027184642628240573,-0.000291979417117788,Higher values decrease predicted risk
+26,OnlineBackup_Yes,0.026518594728550927,0.0001278871306536598,Higher values decrease predicted risk
+27,TechSupport_Yes,0.02564543191187108,-0.0013521143741096115,Higher values decrease predicted risk
+28,DeviceProtection_No internet service,0.024388868232746795,-0.005608664367485867,Higher values decrease predicted risk
+29,TechSupport_No internet service,0.02433385368309602,-0.0009545976048995156,Higher values decrease predicted risk
+30,PaymentMethod_Credit card (automatic),0.020300944095221197,-0.0016929130285902364,Higher values decrease predicted risk
+31,PaymentMethod_Bank transfer (automatic),0.020153850676640724,-0.0027047284450768946,Higher values decrease predicted risk
+32,StreamingMovies_No,0.01884987580590908,0.0006278986427312966,Higher values decrease predicted risk
+33,InternetService_No,0.017328459490811098,-0.0031040445263557596,Higher values decrease predicted risk
+34,DeviceProtection_No,0.016971171750372206,-0.005320996283493805,Higher values increase predicted risk
+35,Partner_Yes,0.01326502135168047,-0.0012767986669524898,Higher values decrease predicted risk
+36,PhoneService_Yes,0.012047196933111924,0.0005324078517851557,Higher values decrease predicted risk
+37,StreamingTV_No,0.00869771512916376,-0.0016258459017920827,Higher values decrease predicted risk
+38,HasMultipleServices,0.008492290980596857,-0.003369452131989426,Higher values increase predicted risk
+39,DeviceProtection_Yes,0.00824950462709513,-0.0018088389048105716,Higher values decrease predicted risk
+40,TenureGroup_13-24m,0.00786915406288265,-0.00043707464856388524,Higher values decrease predicted risk
+41,OnlineBackup_No internet service,0.00732144352075257,-0.0017367396608373826,Higher values decrease predicted risk
+42,StreamingMovies_No internet service,0.0069354537881973705,0.0025595120030095318,Higher values decrease predicted risk
+43,StreamingTV_No internet service,0.006287658153092164,-0.0005889686794736585,Higher values decrease predicted risk
+44,MultipleLines_No phone service,0.005403267935265524,-0.0007704019626534908,Higher values increase predicted risk
+45,OnlineSecurity_No internet service,0.003665872155617728,0.000682913988308494,Higher values decrease predicted risk

@@ -1,0 +1,72 @@
+{
+  "selected_model_key": "catboost",
+  "selected_model": "CatBoost",
+  "threshold_optimization": {
+    "method": "Maximum F1 on validation set",
+    "threshold": 0.6214544191659648,
+    "validation_f1": 0.6591276252014391
+  },
+  "validation_metrics_at_threshold": {
+    "threshold": 0.6214544191659648,
+    "accuracy": 0.8127772848269743,
+    "precision": 0.6375,
+    "recall": 0.6822742474916388,
+    "f1": 0.6591276252019386,
+    "roc_auc": 0.8506717237813647,
+    "pr_auc": 0.6729331330789694,
+    "confusion_matrix": {
+      "true_negative": 712,
+      "false_positive": 116,
+      "false_negative": 95,
+      "true_positive": 204
+    }
+  },
+  "test_metrics": {
+    "threshold": 0.6214544191659648,
+    "accuracy": 0.7821149751596878,
+    "precision": 0.5773672055427251,
+    "recall": 0.6684491978609626,
+    "f1": 0.6195786864931846,
+    "roc_auc": 0.8435596372936527,
+    "pr_auc": 0.6656542761773905,
+    "confusion_matrix": {
+      "true_negative": 852,
+      "false_positive": 183,
+      "false_negative": 124,
+      "true_positive": 250
+    }
+  },
+  "test_classification_report": {
+    "No Churn": {
+      "precision": 0.8729508196721312,
+      "recall": 0.8231884057971014,
+      "f1-score": 0.8473396320238687,
+      "support": 1035.0
+    },
+    "Churn": {
+      "precision": 0.5773672055427251,
+      "recall": 0.6684491978609626,
+      "f1-score": 0.6195786864931846,
+      "support": 374.0
+    },
+    "accuracy": 0.7821149751596878,
+    "macro avg": {
+      "precision": 0.7251590126074281,
+      "recall": 0.7458188018290319,
+      "f1-score": 0.7334591592585267,
+      "support": 1409.0
+    },
+    "weighted avg": {
+      "precision": 0.7944921456590739,
+      "recall": 0.7821149751596878,
+      "f1-score": 0.7868835684124593,
+      "support": 1409.0
+    }
+  },
+  "dataset_summary": {
+    "total_rows": 7043,
+    "validation_rows": 1127,
+    "test_rows": 1409,
+    "test_churn_rate": 0.2654364797728886
+  }
+}

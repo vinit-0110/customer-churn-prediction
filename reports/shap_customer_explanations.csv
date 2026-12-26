@@ -1,0 +1,801 @@
+customer_id,churn_probability,predicted_churn,predicted_label,decision_threshold,rank,feature_name,feature_value,shap_contribution,abs_shap_contribution,impact_direction
+7054-ENNGU,0.415934,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.332555,0.332555,Increases churn risk
+7054-ENNGU,0.415934,0,No,0.621454,2,PaperlessBilling_Yes,No (0),-0.271825,0.271825,Decreases churn risk
+7054-ENNGU,0.415934,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.247765,0.247765,Decreases churn risk
+7054-ENNGU,0.415934,0,No,0.621454,4,TenureGroup_0-12m,Yes (1),0.209011,0.209011,Increases churn risk
+7054-ENNGU,0.415934,0,No,0.621454,5,MonthlyCharges,50.85,-0.18865,0.18865,Decreases churn risk
+7054-ENNGU,0.415934,0,No,0.621454,6,OnlineSecurity_No,Yes (1),0.15398,0.15398,Increases churn risk
+7054-ENNGU,0.415934,0,No,0.621454,7,HasLongTermContract,No (0),0.145589,0.145589,Increases churn risk
+7054-ENNGU,0.415934,0,No,0.621454,8,TechSupport_No,Yes (1),0.136692,0.136692,Increases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.292021,0.292021,Increases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,2,InternetService_Fiber optic,No (0),-0.282126,0.282126,Decreases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,3,PaymentMethod_Electronic check,Yes (1),0.26347,0.26347,Increases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,4,MonthlyCharges,50.30,-0.213666,0.213666,Decreases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,5,PaperlessBilling_Yes,Yes (1),0.185128,0.185128,Increases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,6,OnlineSecurity_No,Yes (1),0.153177,0.153177,Increases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.139121,0.139121,Increases churn risk
+1310-QRITU,0.637959,1,Yes,0.621454,8,TenureGroup_0-12m,No (0),-0.139053,0.139053,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.654563,0.654563,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,2,IsMonthToMonth,No (0),-0.650157,0.650157,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,3,tenure,64,-0.371045,0.371045,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,4,PaperlessBilling_Yes,No (0),-0.270494,0.270494,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,5,InternetService_Fiber optic,No (0),-0.206164,0.206164,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,6,OnlineSecurity_No,No (0),-0.1907,0.1907,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,7,TechSupport_No,No (0),-0.162696,0.162696,Decreases churn risk
+8347-GDTMP,0.019669,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.14689,0.14689,Decreases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.271022,0.271022,Increases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,2,PaymentMethod_Electronic check,Yes (1),0.238104,0.238104,Increases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.210363,0.210363,Increases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,4,PaperlessBilling_Yes,Yes (1),0.179417,0.179417,Increases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,5,TenureGroup_0-12m,No (0),-0.146497,0.146497,Decreases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,6,OnlineSecurity_No,Yes (1),0.136914,0.136914,Increases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.13226,0.13226,Increases churn risk
+4283-FUTGF,0.807559,1,Yes,0.621454,8,HasLongTermContract,No (0),0.115347,0.115347,Increases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.672955,0.672955,Decreases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,2,IsMonthToMonth,No (0),-0.628047,0.628047,Decreases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,3,tenure,66,-0.574898,0.574898,Decreases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.299304,0.299304,Decreases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,5,MonthlyCharges,63.30,-0.291449,0.291449,Decreases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,6,TotalCharges,4189.70,-0.222882,0.222882,Decreases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,7,OnlineSecurity_No,Yes (1),0.210235,0.210235,Increases churn risk
+1525-LNLOJ,0.060539,0,No,0.621454,8,TechSupport_No,Yes (1),0.203866,0.203866,Increases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,1,IsMonthToMonth,No (0),-0.690673,0.690673,Decreases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,2,HasLongTermContract,Yes (1),-0.682346,0.682346,Decreases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,3,MonthlyCharges,19.95,-0.352001,0.352001,Decreases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,4,PaperlessBilling_Yes,No (0),-0.263453,0.263453,Decreases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,5,tenure,51,-0.24925,0.24925,Decreases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,6,InternetService_Fiber optic,No (0),-0.219567,0.219567,Decreases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.204164,0.204164,Decreases churn risk
+1574-DYCWE,0.013775,0,No,0.621454,8,TechSupport_No,No (0),-0.182663,0.182663,Decreases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.642641,0.642641,Decreases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,2,IsMonthToMonth,No (0),-0.51816,0.51816,Decreases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,3,tenure,59,-0.298896,0.298896,Decreases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,4,InternetService_Fiber optic,Yes (1),0.276825,0.276825,Increases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.264106,0.264106,Increases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,6,MonthlyCharges,113.75,0.235472,0.235472,Increases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,7,TotalCharges,6561.25,-0.157891,0.157891,Decreases churn risk
+7663-CUXZB,0.278005,0,No,0.621454,8,OnlineSecurity_No,No (0),-0.156407,0.156407,Decreases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.339311,0.339311,Increases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.276018,0.276018,Decreases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,3,MonthlyCharges,49.55,-0.206459,0.206459,Decreases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,4,PaymentMethod_Electronic check,No (0),-0.188798,0.188798,Decreases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,5,OnlineSecurity_No,Yes (1),0.158304,0.158304,Increases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,6,TechSupport_No,Yes (1),0.151368,0.151368,Increases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,7,TenureGroup_0-12m,No (0),-0.148657,0.148657,Decreases churn risk
+7410-KTVFV,0.407831,0,No,0.621454,8,PaperlessBilling_Yes,Yes (1),0.145334,0.145334,Increases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,1,IsMonthToMonth,No (0),-0.70911,0.70911,Decreases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,2,tenure,41,-0.296954,0.296954,Decreases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.282956,0.282956,Decreases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,4,PaymentMethod_Electronic check,Yes (1),0.273637,0.273637,Increases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,5,MonthlyCharges,51.35,-0.2161,0.2161,Decreases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,6,TechSupport_No,Yes (1),0.187011,0.187011,Increases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,7,OnlineSecurity_No,Yes (1),0.172223,0.172223,Increases churn risk
+8190-ZTQFB,0.309663,0,No,0.621454,8,TotalCharges,2075.10,-0.149943,0.149943,Decreases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,1,tenure,1,0.880365,0.880365,Increases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,2,MonthlyCharges,102.45,0.598469,0.598469,Increases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,3,OnlineSecurity_No,No (0),-0.29026,0.29026,Decreases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,4,InternetService_Fiber optic,Yes (1),0.253116,0.253116,Increases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,5,IsMonthToMonth,Yes (1),0.247969,0.247969,Increases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,6,TenureGroup_0-12m,Yes (1),0.22405,0.22405,Increases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,7,TotalCharges,102.45,0.196035,0.196035,Increases churn risk
+7181-BQYBV,0.945628,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.166958,0.166958,Increases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.272005,0.272005,Increases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,2,InternetService_Fiber optic,Yes (1),0.220063,0.220063,Increases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,3,PaymentMethod_Electronic check,Yes (1),0.213153,0.213153,Increases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,4,TechSupport_No,Yes (1),0.138796,0.138796,Increases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,5,TenureGroup_0-12m,No (0),-0.137986,0.137986,Decreases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,6,HasLongTermContract,No (0),0.136693,0.136693,Increases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,7,Dependents_Yes,Yes (1),-0.13633,0.13633,Decreases churn risk
+6319-IEJWJ,0.752316,1,Yes,0.621454,8,PaperlessBilling_Yes,Yes (1),0.135948,0.135948,Increases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.438508,0.438508,Increases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,2,MonthlyCharges,19.95,-0.347794,0.347794,Decreases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.266424,0.266424,Decreases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,4,TechSupport_No,No (0),-0.241771,0.241771,Decreases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,5,OnlineSecurity_No,No (0),-0.225174,0.225174,Decreases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,6,TenureGroup_0-12m,Yes (1),0.19873,0.19873,Increases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.144019,0.144019,Decreases churn risk
+9788-YTFGE,0.27512,0,No,0.621454,8,HasLongTermContract,No (0),0.137102,0.137102,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.2379,0.2379,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,2,TenureGroup_0-12m,Yes (1),0.224829,0.224829,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.218882,0.218882,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,4,PaymentMethod_Electronic check,Yes (1),0.204364,0.204364,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,5,tenure,7,0.167195,0.167195,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,6,PaperlessBilling_Yes,Yes (1),0.1615,0.1615,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,7,MultipleLines_No,No (0),0.139855,0.139855,Increases churn risk
+2077-MPJQO,0.877982,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.138663,0.138663,Increases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,1,tenure,71,-0.900895,0.900895,Decreases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,2,IsMonthToMonth,No (0),-0.702276,0.702276,Decreases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,3,HasLongTermContract,Yes (1),-0.611991,0.611991,Decreases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,4,PaperlessBilling_Yes,No (0),-0.400555,0.400555,Decreases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,5,MonthlyCharges,104.05,0.360289,0.360289,Increases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,6,TotalCharges,7413.55,-0.28445,0.28445,Decreases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,7,InternetService_Fiber optic,Yes (1),0.247298,0.247298,Increases churn risk
+8089-UZWLX,0.107297,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.173124,0.173124,Decreases churn risk
+9013-AQORL,0.418185,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.387627,0.387627,Increases churn risk
+9013-AQORL,0.418185,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.266547,0.266547,Decreases churn risk
+9013-AQORL,0.418185,0,No,0.621454,3,HasLongTermContract,No (0),0.188487,0.188487,Increases churn risk
+9013-AQORL,0.418185,0,No,0.621454,4,TechSupport_No,Yes (1),0.171121,0.171121,Increases churn risk
+9013-AQORL,0.418185,0,No,0.621454,5,PaperlessBilling_Yes,No (0),-0.166187,0.166187,Decreases churn risk
+9013-AQORL,0.418185,0,No,0.621454,6,Dependents_Yes,Yes (1),-0.164525,0.164525,Decreases churn risk
+9013-AQORL,0.418185,0,No,0.621454,7,OnlineSecurity_No,Yes (1),0.158734,0.158734,Increases churn risk
+9013-AQORL,0.418185,0,No,0.621454,8,tenure,48,-0.157977,0.157977,Decreases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,1,PaperlessBilling_Yes,No (0),-0.329995,0.329995,Decreases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,2,tenure,3,0.326512,0.326512,Increases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.27706,0.27706,Decreases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,4,IsMonthToMonth,Yes (1),0.262744,0.262744,Increases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,5,MonthlyCharges,57.55,-0.217839,0.217839,Decreases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,6,TenureGroup_0-12m,Yes (1),0.193428,0.193428,Increases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,7,PaymentMethod_Electronic check,Yes (1),0.19161,0.19161,Increases churn risk
+7404-JLKQG,0.620271,0,No,0.621454,8,OnlineSecurity_No,Yes (1),0.145775,0.145775,Increases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,1,OnlineSecurity_No,No (0),-0.283392,0.283392,Decreases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.263911,0.263911,Increases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.23086,0.23086,Increases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,4,tenure,6,0.21496,0.21496,Increases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,5,PaperlessBilling_Yes,Yes (1),0.194175,0.194175,Increases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,6,TenureGroup_0-12m,Yes (1),0.186099,0.186099,Increases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,7,PaymentMethod_Electronic check,Yes (1),0.181086,0.181086,Increases churn risk
+5760-FXFVO,0.709621,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.131839,0.131839,Increases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.703152,0.703152,Decreases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,2,IsMonthToMonth,No (0),-0.50756,0.50756,Decreases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.248169,0.248169,Decreases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,4,MonthlyCharges,63.90,-0.222838,0.222838,Decreases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,5,PaymentMethod_Electronic check,No (0),-0.198122,0.198122,Decreases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,6,TechSupport_No,No (0),-0.160772,0.160772,Decreases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.139241,0.139241,Decreases churn risk
+6203-HBZPA,0.071547,0,No,0.621454,8,tenure,52,-0.109781,0.109781,Decreases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,1,tenure,3,0.400503,0.400503,Increases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,2,InternetService_Fiber optic,No (0),-0.287959,0.287959,Decreases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,3,IsMonthToMonth,Yes (1),0.264672,0.264672,Increases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,4,PaymentMethod_Electronic check,No (0),-0.226981,0.226981,Decreases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,5,TenureGroup_0-12m,Yes (1),0.211074,0.211074,Increases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,6,TechSupport_No,Yes (1),0.160793,0.160793,Increases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,7,MonthlyCharges,40.15,-0.157692,0.157692,Decreases churn risk
+6338-AVWCY,0.773786,1,Yes,0.621454,8,OnlineSecurity_No,Yes (1),0.15734,0.15734,Increases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,1,IsMonthToMonth,No (0),-0.80291,0.80291,Decreases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,2,MonthlyCharges,19.90,-0.343412,0.343412,Decreases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,3,OnlineSecurity_No,No (0),-0.239819,0.239819,Decreases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.229387,0.229387,Decreases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,5,TechSupport_No,No (0),-0.223118,0.223118,Decreases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,6,PaperlessBilling_Yes,No (0),-0.211587,0.211587,Decreases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,7,TenureGroup_0-12m,Yes (1),0.199778,0.199778,Increases churn risk
+7677-SJJJK,0.050859,0,No,0.621454,8,HasLongTermContract,No (0),0.194016,0.194016,Increases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.440991,0.440991,Increases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.285446,0.285446,Decreases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,3,MonthlyCharges,26.20,-0.256026,0.256026,Decreases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,4,tenure,40,-0.24769,0.24769,Decreases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,5,OnlineSecurity_No,No (0),-0.225,0.225,Decreases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,6,TechSupport_No,No (0),-0.220048,0.220048,Decreases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,7,PaymentMethod_Electronic check,Yes (1),0.184068,0.184068,Increases churn risk
+2129-ALKBS,0.250111,0,No,0.621454,8,TenureGroup_25-48m,Yes (1),-0.171078,0.171078,Decreases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,1,MonthlyCharges,106.35,0.372444,0.372444,Increases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,2,tenure,34,-0.272365,0.272365,Decreases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,3,IsMonthToMonth,Yes (1),0.257797,0.257797,Increases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,4,InternetService_Fiber optic,Yes (1),0.218754,0.218754,Increases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.207973,0.207973,Increases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,6,HasLongTermContract,No (0),0.142347,0.142347,Increases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,7,PaperlessBilling_Yes,Yes (1),0.142207,0.142207,Increases churn risk
+5380-WJKOV,0.768036,1,Yes,0.621454,8,OnlineSecurity_No,Yes (1),0.141398,0.141398,Increases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.308561,0.308561,Increases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,2,OnlineSecurity_No,No (0),-0.286781,0.286781,Decreases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.251575,0.251575,Decreases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,4,PaymentMethod_Electronic check,Yes (1),0.229773,0.229773,Increases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,5,TenureGroup_0-12m,Yes (1),0.189165,0.189165,Increases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,6,MonthlyCharges,48.20,-0.160222,0.160222,Decreases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,7,tenure,7,0.157415,0.157415,Increases churn risk
+0015-UOCOJ,0.616383,0,No,0.621454,8,PaperlessBilling_Yes,Yes (1),0.146091,0.146091,Increases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,1,tenure,72,-1.123864,1.123864,Decreases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,2,IsMonthToMonth,No (0),-0.625767,0.625767,Decreases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,3,HasLongTermContract,Yes (1),-0.529326,0.529326,Decreases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,4,MonthlyCharges,25.00,-0.274993,0.274993,Decreases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,5,PaperlessBilling_Yes,No (0),-0.230205,0.230205,Decreases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,6,InternetService_Fiber optic,No (0),-0.226924,0.226924,Decreases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.20023,0.20023,Decreases churn risk
+8224-KDLKN,0.010977,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.199648,0.199648,Decreases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,1,tenure,71,-0.80463,0.80463,Decreases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,2,HasLongTermContract,Yes (1),-0.655788,0.655788,Decreases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,3,IsMonthToMonth,No (0),-0.539604,0.539604,Decreases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.276802,0.276802,Decreases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.275733,0.275733,Increases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,6,OnlineSecurity_No,No (0),-0.184446,0.184446,Decreases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,7,TechSupport_No,No (0),-0.164986,0.164986,Decreases churn risk
+5702-KVQRD,0.052298,0,No,0.621454,8,TotalCharges,5832.65,-0.139904,0.139904,Decreases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,1,IsMonthToMonth,No (0),-0.593538,0.593538,Decreases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,2,tenure,57,-0.324035,0.324035,Decreases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.280265,0.280265,Decreases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.248391,0.248391,Decreases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,5,HasLongTermContract,No (0),0.183221,0.183221,Increases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,6,TotalCharges,3913.30,-0.176866,0.176866,Decreases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,7,TechSupport_No,Yes (1),0.161183,0.161183,Increases churn risk
+2325-ZUSFD,0.123423,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.144339,0.144339,Decreases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,1,tenure,66,-0.626079,0.626079,Decreases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,2,IsMonthToMonth,Yes (1),0.353468,0.353468,Increases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,3,MonthlyCharges,99.50,0.326259,0.326259,Increases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,4,InternetService_Fiber optic,Yes (1),0.196282,0.196282,Increases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,5,TotalCharges,6822.15,-0.194008,0.194008,Decreases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,6,TechSupport_No,Yes (1),0.17246,0.17246,Increases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.161967,0.161967,Decreases churn risk
+1587-FKLZB,0.617342,0,No,0.621454,8,OnlineSecurity_No,Yes (1),0.139646,0.139646,Increases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,1,tenure,72,-1.027137,1.027137,Decreases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,2,HasLongTermContract,Yes (1),-0.843625,0.843625,Decreases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,3,IsMonthToMonth,No (0),-0.595287,0.595287,Decreases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,4,TotalCharges,8165.10,-0.43873,0.43873,Decreases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.290835,0.290835,Increases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,6,MonthlyCharges,109.55,0.258812,0.258812,Increases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.244361,0.244361,Decreases churn risk
+0536-ACXIP,0.083681,0,No,0.621454,8,InternetService_Fiber optic,Yes (1),0.236977,0.236977,Increases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.630521,0.630521,Decreases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,2,IsMonthToMonth,No (0),-0.556148,0.556148,Decreases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.226102,0.226102,Decreases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,4,MonthlyCharges,67.40,-0.168082,0.168082,Decreases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,5,PaperlessBilling_Yes,No (0),-0.154843,0.154843,Decreases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,6,OnlineSecurity_No,No (0),-0.151452,0.151452,Decreases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,7,TechSupport_No,No (0),-0.137466,0.137466,Decreases churn risk
+9755-JHNMN,0.051687,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.132213,0.132213,Decreases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.323154,0.323154,Increases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,2,tenure,34,-0.233501,0.233501,Decreases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.228354,0.228354,Increases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,4,SeniorCitizen,Yes (1),0.161378,0.161378,Increases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,5,PaymentMethod_Electronic check,No (0),-0.161133,0.161133,Decreases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,6,TenureGroup_0-12m,No (0),-0.150888,0.150888,Decreases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.14817,0.14817,Increases churn risk
+8988-ECPJR,0.635672,1,Yes,0.621454,8,OnlineSecurity_No,Yes (1),0.145706,0.145706,Increases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.768422,0.768422,Decreases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,2,IsMonthToMonth,No (0),-0.745584,0.745584,Decreases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,3,MonthlyCharges,19.70,-0.349462,0.349462,Decreases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.253818,0.253818,Decreases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,5,OnlineSecurity_No,No (0),-0.224418,0.224418,Decreases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,6,TechSupport_No,No (0),-0.223074,0.223074,Decreases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.189882,0.189882,Decreases churn risk
+5495-GPSRW,0.021612,0,No,0.621454,8,PaperlessBilling_Yes,Yes (1),0.168888,0.168888,Increases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.332738,0.332738,Increases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,2,PaperlessBilling_Yes,No (0),-0.307346,0.307346,Decreases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,3,OnlineSecurity_No,No (0),-0.266513,0.266513,Decreases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,4,InternetService_Fiber optic,Yes (1),0.243612,0.243612,Increases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,5,TenureGroup_0-12m,Yes (1),0.232925,0.232925,Increases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,6,tenure,7,0.147788,0.147788,Increases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,7,HasLongTermContract,No (0),0.130155,0.130155,Increases churn risk
+2070-FNEXE,0.620551,0,No,0.621454,8,TechSupport_No,Yes (1),0.123888,0.123888,Increases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.351102,0.351102,Increases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.308713,0.308713,Decreases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,3,tenure,41,-0.258238,0.258238,Decreases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,4,MonthlyCharges,55.70,-0.233759,0.233759,Decreases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,5,PaymentMethod_Electronic check,No (0),-0.185873,0.185873,Decreases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,6,TotalCharges,2237.55,-0.183116,0.183116,Decreases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,7,OnlineSecurity_No,Yes (1),0.175907,0.175907,Increases churn risk
+3413-CSSTH,0.31669,0,No,0.621454,8,TechSupport_No,Yes (1),0.162696,0.162696,Increases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.276215,0.276215,Increases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,2,InternetService_Fiber optic,Yes (1),0.22358,0.22358,Increases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,3,PaymentMethod_Electronic check,Yes (1),0.220827,0.220827,Increases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,4,MonthlyCharges,93.50,0.188093,0.188093,Increases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,5,PaperlessBilling_Yes,Yes (1),0.179683,0.179683,Increases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,6,TenureGroup_0-12m,No (0),-0.146371,0.146371,Decreases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.140603,0.140603,Increases churn risk
+2985-FMWYF,0.846277,1,Yes,0.621454,8,OnlineSecurity_No,Yes (1),0.135077,0.135077,Increases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.406014,0.406014,Increases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,2,MonthlyCharges,20.45,-0.318413,0.318413,Decreases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.25563,0.25563,Decreases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,4,TechSupport_No,No (0),-0.251912,0.251912,Decreases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,5,tenure,2,0.251864,0.251864,Increases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,6,OnlineSecurity_No,No (0),-0.23035,0.23035,Decreases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,7,TenureGroup_0-12m,Yes (1),0.198223,0.198223,Increases churn risk
+3594-IVHJZ,0.354913,0,No,0.621454,8,PaperlessBilling_Yes,Yes (1),0.137468,0.137468,Increases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,1,IsMonthToMonth,No (0),-0.597208,0.597208,Decreases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,2,tenure,53,-0.238914,0.238914,Decreases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,3,TechSupport_No,No (0),-0.220184,0.220184,Decreases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,4,InternetService_Fiber optic,Yes (1),0.208094,0.208094,Increases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,5,TotalCharges,5042.75,-0.199034,0.199034,Decreases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,6,MonthlyCharges,94.45,0.186043,0.186043,Increases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,7,HasLongTermContract,No (0),0.169754,0.169754,Increases churn risk
+0440-UEDAI,0.238736,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.14693,0.14693,Decreases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.344932,0.344932,Increases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.283022,0.283022,Decreases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,3,tenure,47,-0.275406,0.275406,Decreases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.254547,0.254547,Decreases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.207425,0.207425,Increases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,6,MonthlyCharges,55.30,-0.167729,0.167729,Decreases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,7,HasLongTermContract,No (0),0.157723,0.157723,Increases churn risk
+9308-ANMVE,0.286578,0,No,0.621454,8,TechSupport_No,Yes (1),0.14388,0.14388,Increases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,1,IsMonthToMonth,No (0),-0.479533,0.479533,Decreases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,2,MonthlyCharges,110.05,0.346119,0.346119,Increases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,3,InternetService_Fiber optic,Yes (1),0.275301,0.275301,Increases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,4,Dependents_Yes,Yes (1),-0.212858,0.212858,Decreases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,5,HasLongTermContract,No (0),0.190599,0.190599,Increases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,6,ServiceCount,7,0.174073,0.174073,Increases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,7,TechSupport_No,No (0),-0.160488,0.160488,Decreases churn risk
+5027-YOCXN,0.481341,0,No,0.621454,8,OnlineSecurity_No,No (0),-0.155746,0.155746,Decreases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.307659,0.307659,Increases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.296134,0.296134,Decreases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,3,TechSupport_No,No (0),-0.252949,0.252949,Decreases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,4,MonthlyCharges,68.55,-0.221177,0.221177,Decreases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.219276,0.219276,Increases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,6,TenureGroup_0-12m,Yes (1),0.188596,0.188596,Increases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,7,tenure,8,0.146915,0.146915,Increases churn risk
+3780-YVMFA,0.557253,0,No,0.621454,8,HasLongTermContract,No (0),0.145602,0.145602,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,1,tenure,3,0.364657,0.364657,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,2,InternetService_Fiber optic,Yes (1),0.227734,0.227734,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,3,TenureGroup_0-12m,Yes (1),0.214045,0.214045,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,4,IsMonthToMonth,Yes (1),0.207538,0.207538,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,5,MonthlyCharges,89.45,0.164978,0.164978,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,6,PaymentMethod_Electronic check,Yes (1),0.160716,0.160716,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,7,PaperlessBilling_Yes,Yes (1),0.148972,0.148972,Increases churn risk
+9611-CTWIH,0.891286,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.146397,0.146397,Increases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,1,tenure,72,-1.061041,1.061041,Decreases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,2,HasLongTermContract,Yes (1),-0.756667,0.756667,Decreases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,3,IsMonthToMonth,No (0),-0.559826,0.559826,Decreases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,4,TotalCharges,8075.35,-0.532322,0.532322,Decreases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,5,MonthlyCharges,109.75,0.257338,0.257338,Increases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,6,InternetService_Fiber optic,Yes (1),0.245907,0.245907,Increases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.19305,0.19305,Decreases churn risk
+9866-OCCKE,0.044474,0,No,0.621454,8,OnlineSecurity_No,No (0),-0.176703,0.176703,Decreases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,1,MonthlyCharges,96.05,0.325404,0.325404,Increases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.291946,0.291946,Increases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.241828,0.241828,Increases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,4,OnlineSecurity_No,No (0),-0.239107,0.239107,Decreases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.205029,0.205029,Increases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,6,PaperlessBilling_Yes,Yes (1),0.15864,0.15864,Increases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,7,TenureGroup_0-12m,No (0),-0.137388,0.137388,Decreases churn risk
+9692-TUSXH,0.783282,1,Yes,0.621454,8,HasLongTermContract,No (0),0.134996,0.134996,Increases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,1,IsMonthToMonth,No (0),-0.630522,0.630522,Decreases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.289439,0.289439,Decreases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,3,tenure,34,-0.280145,0.280145,Decreases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.231413,0.231413,Decreases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,5,HasLongTermContract,No (0),0.182286,0.182286,Increases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,6,MonthlyCharges,60.80,-0.17118,0.17118,Decreases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.156845,0.156845,Decreases churn risk
+4086-ATNFV,0.10879,0,No,0.621454,8,TechSupport_No,Yes (1),0.141853,0.141853,Increases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.684696,0.684696,Decreases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,2,tenure,69,-0.646008,0.646008,Decreases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,3,IsMonthToMonth,No (0),-0.632517,0.632517,Decreases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,4,MonthlyCharges,99.35,0.376197,0.376197,Increases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.255645,0.255645,Increases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,6,InternetService_Fiber optic,Yes (1),0.226961,0.226961,Increases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,7,TechSupport_No,No (0),-0.203383,0.203383,Decreases churn risk
+4419-UJMUS,0.224771,0,No,0.621454,8,TotalCharges,6856.45,-0.185478,0.185478,Decreases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,1,InternetService_Fiber optic,No (0),-0.296784,0.296784,Decreases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,2,IsMonthToMonth,Yes (1),0.278092,0.278092,Increases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,3,MonthlyCharges,48.95,-0.244429,0.244429,Decreases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,4,TenureGroup_0-12m,Yes (1),0.216897,0.216897,Increases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,5,tenure,6,0.214609,0.214609,Increases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.176414,0.176414,Decreases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,7,OnlineSecurity_No,Yes (1),0.15074,0.15074,Increases churn risk
+2720-FVBQP,0.601348,0,No,0.621454,8,TechSupport_No,Yes (1),0.141845,0.141845,Increases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,1,IsMonthToMonth,No (0),-0.649676,0.649676,Decreases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.289041,0.289041,Decreases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,3,OnlineSecurity_No,No (0),-0.237274,0.237274,Decreases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,4,MonthlyCharges,61.60,-0.194645,0.194645,Decreases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,5,HasLongTermContract,No (0),0.182972,0.182972,Increases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.165791,0.165791,Decreases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,7,TechSupport_No,Yes (1),0.13896,0.13896,Increases churn risk
+0074-HDKDG,0.09552,0,No,0.621454,8,TenureGroup_0-12m,No (0),-0.131799,0.131799,Decreases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,1,PaperlessBilling_Yes,No (0),-0.350727,0.350727,Decreases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,2,IsMonthToMonth,Yes (1),0.349128,0.349128,Increases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,3,InternetService_Fiber optic,Yes (1),0.24348,0.24348,Increases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,4,TenureGroup_0-12m,No (0),-0.153483,0.153483,Decreases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,5,PaymentMethod_Electronic check,No (0),-0.145519,0.145519,Decreases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,6,OnlineSecurity_No,Yes (1),0.142495,0.142495,Increases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,7,TotalCharges,1758.60,-0.138391,0.138391,Decreases churn risk
+6825-UYPFK,0.518911,0,No,0.621454,8,HasLongTermContract,No (0),0.131535,0.131535,Increases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.362474,0.362474,Increases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,2,MonthlyCharges,19.60,-0.341035,0.341035,Decreases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,3,tenure,2,0.275116,0.275116,Increases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.250136,0.250136,Decreases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,5,OnlineSecurity_No,No (0),-0.240981,0.240981,Decreases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,6,TechSupport_No,No (0),-0.237902,0.237902,Decreases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,7,PaymentMethod_Electronic check,Yes (1),0.169662,0.169662,Increases churn risk
+7854-EKTJL,0.376444,0,No,0.621454,8,PaperlessBilling_Yes,Yes (1),0.153191,0.153191,Increases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.300964,0.300964,Increases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,2,InternetService_Fiber optic,Yes (1),0.22759,0.22759,Increases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,3,tenure,32,-0.214163,0.214163,Decreases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,4,PaymentMethod_Electronic check,No (0),-0.181563,0.181563,Decreases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,5,TotalCharges,2664.30,-0.166269,0.166269,Decreases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,6,MonthlyCharges,85.65,0.162148,0.162148,Increases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.157211,0.157211,Increases churn risk
+9944-AEXBM,0.658551,1,Yes,0.621454,8,TenureGroup_0-12m,No (0),-0.156627,0.156627,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.656054,0.656054,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,2,IsMonthToMonth,No (0),-0.650346,0.650346,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,3,tenure,62,-0.568703,0.568703,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,4,MonthlyCharges,23.65,-0.271317,0.271317,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,5,InternetService_Fiber optic,No (0),-0.222632,0.222632,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,6,PaperlessBilling_Yes,No (0),-0.213192,0.213192,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.192342,0.192342,Decreases churn risk
+2632-TACXW,0.022037,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.172795,0.172795,Decreases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,1,tenure,1,0.811368,0.811368,Increases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,2,TotalCharges,35.55,0.328637,0.328637,Increases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,3,PaymentMethod_Electronic check,Yes (1),0.289374,0.289374,Increases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,4,InternetService_Fiber optic,No (0),-0.268734,0.268734,Decreases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,5,IsMonthToMonth,Yes (1),0.232054,0.232054,Increases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,6,TenureGroup_0-12m,Yes (1),0.203274,0.203274,Increases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.192196,0.192196,Increases churn risk
+0841-NULXI,0.933203,1,Yes,0.621454,8,PaperlessBilling_Yes,Yes (1),0.169701,0.169701,Increases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,1,tenure,1,0.845578,0.845578,Increases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,2,TotalCharges,69.50,0.349977,0.349977,Increases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.250383,0.250383,Increases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,4,IsMonthToMonth,Yes (1),0.249275,0.249275,Increases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,5,TenureGroup_0-12m,Yes (1),0.214681,0.214681,Increases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,6,TechSupport_No,Yes (1),0.173697,0.173697,Increases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,7,PaymentMethod_Electronic check,No (0),-0.164706,0.164706,Decreases churn risk
+5186-SAMNZ,0.897443,1,Yes,0.621454,8,MonthlyCharges,69.50,-0.149718,0.149718,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.624669,0.624669,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,2,IsMonthToMonth,No (0),-0.549305,0.549305,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,3,tenure,60,-0.445751,0.445751,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,4,MonthlyCharges,59.85,-0.25147,0.25147,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,5,InternetService_Fiber optic,No (0),-0.214361,0.214361,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,6,PaperlessBilling_Yes,No (0),-0.174172,0.174172,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.167832,0.167832,Decreases churn risk
+9372-TXXPS,0.021895,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.154217,0.154217,Decreases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,1,IsMonthToMonth,No (0),-0.661432,0.661432,Decreases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.293786,0.293786,Decreases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,3,OnlineSecurity_No,No (0),-0.266314,0.266314,Decreases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,4,TechSupport_No,Yes (1),0.174402,0.174402,Increases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,5,HasLongTermContract,No (0),0.172151,0.172151,Increases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.170265,0.170265,Decreases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,7,TotalCharges,1549.75,-0.15445,0.15445,Decreases churn risk
+4700-UBQMV,0.228311,0,No,0.621454,8,PaperlessBilling_Yes,Yes (1),0.147415,0.147415,Increases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.583472,0.583472,Decreases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,2,IsMonthToMonth,No (0),-0.524149,0.524149,Decreases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,3,tenure,59,-0.337448,0.337448,Decreases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,4,MonthlyCharges,111.10,0.313718,0.313718,Increases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,5,InternetService_Fiber optic,Yes (1),0.250349,0.250349,Increases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,6,TotalCharges,6555.20,-0.244535,0.244535,Decreases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,7,PaymentMethod_Mailed check,Yes (1),-0.197969,0.197969,Decreases churn risk
+8591-TKMZH,0.111276,0,No,0.621454,8,TechSupport_No,No (0),-0.185565,0.185565,Decreases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,1,IsMonthToMonth,No (0),-0.699926,0.699926,Decreases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,2,InternetService_Fiber optic,Yes (1),0.253483,0.253483,Increases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,3,OnlineSecurity_No,No (0),-0.223233,0.223233,Decreases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,4,MonthlyCharges,80.65,0.176548,0.176548,Increases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,5,HasLongTermContract,No (0),0.173196,0.173196,Increases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.163286,0.163286,Decreases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,7,TechSupport_No,Yes (1),0.136126,0.136126,Increases churn risk
+5566-SOEZD,0.260768,0,No,0.621454,8,TenureGroup_0-12m,No (0),-0.131443,0.131443,Decreases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,1,PaperlessBilling_Yes,No (0),-0.294385,0.294385,Decreases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,2,IsMonthToMonth,Yes (1),0.273263,0.273263,Increases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,3,tenure,4,0.243388,0.243388,Increases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.239931,0.239931,Decreases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,5,TenureGroup_0-12m,Yes (1),0.200687,0.200687,Increases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,6,PaymentMethod_Electronic check,Yes (1),0.190065,0.190065,Increases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,7,OnlineSecurity_No,Yes (1),0.164053,0.164053,Increases churn risk
+2480-SQIOB,0.591597,0,No,0.621454,8,MonthlyCharges,44.80,-0.158451,0.158451,Decreases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.598573,0.598573,Decreases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,2,IsMonthToMonth,No (0),-0.537981,0.537981,Decreases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,3,tenure,65,-0.530985,0.530985,Decreases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,4,MonthlyCharges,109.05,0.431397,0.431397,Increases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.263391,0.263391,Increases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,6,InternetService_Fiber optic,Yes (1),0.250376,0.250376,Increases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.172114,0.172114,Decreases churn risk
+2307-FYNNL,0.307612,0,No,0.621454,8,TechSupport_No,No (0),-0.158848,0.158848,Decreases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.771698,0.771698,Decreases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,2,IsMonthToMonth,No (0),-0.62719,0.62719,Decreases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,3,PaperlessBilling_Yes,No (0),-0.260871,0.260871,Decreases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.256598,0.256598,Decreases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,5,PaymentMethod_Electronic check,No (0),-0.198146,0.198146,Decreases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,6,OnlineSecurity_No,Yes (1),0.182216,0.182216,Increases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,7,TechSupport_No,Yes (1),0.167149,0.167149,Increases churn risk
+1936-CZAKF,0.119736,0,No,0.621454,8,tenure,49,-0.161271,0.161271,Decreases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,1,IsMonthToMonth,No (0),-0.636908,0.636908,Decreases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.267688,0.267688,Decreases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,3,OnlineSecurity_No,No (0),-0.245768,0.245768,Decreases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,4,PaperlessBilling_Yes,No (0),-0.231107,0.231107,Decreases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,5,MonthlyCharges,59.00,-0.200355,0.200355,Decreases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,6,HasLongTermContract,No (0),0.16406,0.16406,Increases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.158355,0.158355,Decreases churn risk
+9473-CBZOP,0.104927,0,No,0.621454,8,tenure,28,-0.148324,0.148324,Decreases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,1,MonthlyCharges,105.30,0.50573,0.50573,Increases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,2,tenure,6,0.324719,0.324719,Increases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,3,TenureGroup_0-12m,Yes (1),0.250727,0.250727,Increases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,4,IsMonthToMonth,Yes (1),0.24596,0.24596,Increases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,5,InternetService_Fiber optic,Yes (1),0.221501,0.221501,Increases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,6,PaperlessBilling_Yes,Yes (1),0.177161,0.177161,Increases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,7,PaymentMethod_Electronic check,Yes (1),0.170086,0.170086,Increases churn risk
+4587-VVTOX,0.93235,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.13887,0.13887,Increases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,1,IsMonthToMonth,No (0),-0.57453,0.57453,Decreases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.246391,0.246391,Decreases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,3,PaymentMethod_Electronic check,Yes (1),0.245659,0.245659,Increases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,4,PaperlessBilling_Yes,No (0),-0.201425,0.201425,Decreases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,5,OnlineSecurity_No,No (0),-0.189596,0.189596,Decreases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,6,MonthlyCharges,65.40,-0.1895,0.1895,Decreases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,7,tenure,44,-0.177944,0.177944,Decreases churn risk
+9209-NWPGU,0.138983,0,No,0.621454,8,HasLongTermContract,No (0),0.163909,0.163909,Increases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.730737,0.730737,Decreases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,2,IsMonthToMonth,No (0),-0.512442,0.512442,Decreases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,3,tenure,68,-0.504806,0.504806,Decreases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,4,InternetService_Fiber optic,No (0),-0.239257,0.239257,Decreases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,5,PaymentMethod_Electronic check,No (0),-0.229832,0.229832,Decreases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,6,MonthlyCharges,60.30,-0.212151,0.212151,Decreases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,7,TechSupport_No,No (0),-0.20262,0.20262,Decreases churn risk
+8181-YHCMF,0.032806,0,No,0.621454,8,PaperlessBilling_Yes,No (0),-0.191745,0.191745,Decreases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,1,tenure,5,0.399807,0.399807,Increases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.288496,0.288496,Increases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,3,OnlineSecurity_No,No (0),-0.271147,0.271147,Decreases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,4,MonthlyCharges,90.35,0.243439,0.243439,Increases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,5,InternetService_Fiber optic,Yes (1),0.235987,0.235987,Increases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,6,TenureGroup_0-12m,Yes (1),0.23438,0.23438,Increases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,7,PaperlessBilling_Yes,Yes (1),0.148484,0.148484,Increases churn risk
+8212-DJRCH,0.74635,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.140489,0.140489,Increases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.268426,0.268426,Increases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,2,InternetService_Fiber optic,Yes (1),0.226388,0.226388,Increases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,3,TenureGroup_0-12m,Yes (1),0.219198,0.219198,Increases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,4,PaymentMethod_Electronic check,No (0),-0.158225,0.158225,Decreases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,5,OnlineSecurity_No,Yes (1),0.143431,0.143431,Increases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,6,TechSupport_No,Yes (1),0.141825,0.141825,Increases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,7,PaperlessBilling_Yes,Yes (1),0.138124,0.138124,Increases churn risk
+0958-YHXGP,0.701511,1,Yes,0.621454,8,MonthlyCharges,69.90,-0.119606,0.119606,Decreases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,1,tenure,67,-0.638411,0.638411,Decreases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,2,IsMonthToMonth,No (0),-0.591502,0.591502,Decreases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,3,TotalCharges,7482.10,-0.258192,0.258192,Decreases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.238206,0.238206,Decreases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,5,InternetService_Fiber optic,Yes (1),0.232362,0.232362,Increases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,6,PaymentMethod_Electronic check,Yes (1),0.229422,0.229422,Increases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,7,MonthlyCharges,111.30,0.195063,0.195063,Increases churn risk
+2659-VXMWZ,0.233021,0,No,0.621454,8,Dependents_Yes,Yes (1),-0.1887,0.1887,Decreases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,1,MonthlyCharges,100.85,0.375045,0.375045,Increases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,2,PaperlessBilling_Yes,No (0),-0.333977,0.333977,Decreases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,3,IsMonthToMonth,Yes (1),0.283102,0.283102,Increases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,4,tenure,34,-0.274138,0.274138,Decreases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,5,InternetService_Fiber optic,Yes (1),0.24817,0.24817,Increases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,6,PaymentMethod_Electronic check,Yes (1),0.209911,0.209911,Increases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,7,HasLongTermContract,No (0),0.160914,0.160914,Increases churn risk
+0899-LIIBW,0.726978,1,Yes,0.621454,8,TenureGroup_0-12m,No (0),-0.134448,0.134448,Decreases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,1,IsMonthToMonth,No (0),-0.706563,0.706563,Decreases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,2,MonthlyCharges,20.85,-0.292878,0.292878,Decreases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.219641,0.219641,Decreases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.219233,0.219233,Decreases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,5,TechSupport_No,No (0),-0.203064,0.203064,Decreases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,6,HasLongTermContract,No (0),0.197345,0.197345,Increases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,7,PaymentMethod_Bank transfer (automatic),Yes (1),0.171938,0.171938,Increases churn risk
+9746-UGFAC,0.096882,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.14861,0.14861,Decreases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.337652,0.337652,Increases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,2,tenure,46,-0.255135,0.255135,Decreases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,3,OnlineSecurity_No,No (0),-0.253815,0.253815,Decreases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,4,InternetService_Fiber optic,Yes (1),0.249651,0.249651,Increases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,5,PaymentMethod_Electronic check,No (0),-0.189854,0.189854,Decreases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,6,TechSupport_No,Yes (1),0.148132,0.148132,Increases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,7,HasLongTermContract,No (0),0.140425,0.140425,Increases churn risk
+5575-TPIZQ,0.534141,0,No,0.621454,8,TenureGroup_0-12m,No (0),-0.129148,0.129148,Decreases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.363749,0.363749,Increases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.27987,0.27987,Decreases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,3,HasLongTermContract,No (0),0.189648,0.189648,Increases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,4,TechSupport_No,No (0),-0.184238,0.184238,Decreases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,5,OnlineSecurity_No,No (0),-0.172362,0.172362,Decreases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,6,TenureGroup_0-12m,No (0),-0.138855,0.138855,Decreases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.121697,0.121697,Decreases churn risk
+4002-BQWPQ,0.265595,0,No,0.621454,8,PaperlessBilling_Yes,No (0),-0.119369,0.119369,Decreases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.265386,0.265386,Increases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,2,TenureGroup_0-12m,Yes (1),0.240785,0.240785,Increases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.227129,0.227129,Increases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,4,PaymentMethod_Electronic check,No (0),-0.180645,0.180645,Decreases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,5,tenure,7,0.175736,0.175736,Increases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,6,SeniorCitizen,Yes (1),0.172,0.172,Increases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,7,PaperlessBilling_Yes,Yes (1),0.149642,0.149642,Increases churn risk
+8699-ASUFO,0.838903,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.147878,0.147878,Increases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,1,IsMonthToMonth,No (0),-0.493164,0.493164,Decreases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,2,tenure,63,-0.488038,0.488038,Decreases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.228547,0.228547,Decreases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,4,HasLongTermContract,No (0),0.196354,0.196354,Increases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,5,PaymentMethod_Electronic check,No (0),-0.155226,0.155226,Decreases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,6,OnlineSecurity_No,No (0),-0.151797,0.151797,Decreases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,7,TechSupport_No,No (0),-0.1479,0.1479,Decreases churn risk
+6685-GBWJZ,0.122432,0,No,0.621454,8,PaperlessBilling_Yes,No (0),-0.132243,0.132243,Decreases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,1,tenure,60,-0.649894,0.649894,Decreases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,2,MonthlyCharges,99.00,0.328772,0.328772,Increases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,3,IsMonthToMonth,Yes (1),0.272539,0.272539,Increases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,4,TechSupport_No,No (0),-0.25197,0.25197,Decreases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.236567,0.236567,Increases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,6,TotalCharges,6017.90,-0.229621,0.229621,Decreases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,7,InternetService_Fiber optic,Yes (1),0.210654,0.210654,Increases churn risk
+2277-DJJDL,0.599834,0,No,0.621454,8,TechSupport_Yes,Yes (1),-0.153327,0.153327,Decreases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,1,tenure,1,0.89512,0.89512,Increases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,2,TotalCharges,19.90,0.476842,0.476842,Increases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,3,IsMonthToMonth,Yes (1),0.415421,0.415421,Increases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,4,MonthlyCharges,19.90,-0.254041,0.254041,Decreases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,5,InternetService_Fiber optic,No (0),-0.250994,0.250994,Decreases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,6,TechSupport_No,No (0),-0.23003,0.23003,Decreases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,7,OnlineSecurity_No,No (0),-0.21769,0.21769,Decreases churn risk
+2369-FEVNO,0.674602,1,Yes,0.621454,8,TenureGroup_0-12m,Yes (1),0.200399,0.200399,Increases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.283026,0.283026,Increases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,2,tenure,31,-0.224234,0.224234,Decreases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.221873,0.221873,Increases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,4,PaymentMethod_Electronic check,Yes (1),0.184918,0.184918,Increases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,5,TenureGroup_0-12m,No (0),-0.14314,0.14314,Decreases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,6,PaperlessBilling_Yes,Yes (1),0.143121,0.143121,Increases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,7,HasLongTermContract,No (0),0.14312,0.14312,Increases churn risk
+8714-EUHJO,0.677932,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.142929,0.142929,Increases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,1,MonthlyCharges,96.20,0.350974,0.350974,Increases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.244678,0.244678,Increases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,3,TechSupport_No,No (0),-0.234395,0.234395,Decreases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,4,tenure,32,-0.228367,0.228367,Decreases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,5,InternetService_Fiber optic,Yes (1),0.225874,0.225874,Increases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,6,PaymentMethod_Electronic check,Yes (1),0.220588,0.220588,Increases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,7,TotalCharges,3183.40,-0.197486,0.197486,Decreases churn risk
+0963-ZBDRN,0.623544,1,Yes,0.621454,8,HasLongTermContract,No (0),0.14712,0.14712,Increases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,1,MonthlyCharges,115.65,0.52344,0.52344,Increases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,2,IsMonthToMonth,No (0),-0.465562,0.465562,Decreases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,3,tenure,70,-0.46413,0.46413,Decreases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,4,HasLongTermContract,No (0),0.375691,0.375691,Increases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,5,InternetService_Fiber optic,Yes (1),0.254915,0.254915,Increases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.163072,0.163072,Decreases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.156848,0.156848,Decreases churn risk
+1444-VVSGW,0.511759,0,No,0.621454,8,TechSupport_No,No (0),-0.144677,0.144677,Decreases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.744602,0.744602,Decreases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,2,IsMonthToMonth,No (0),-0.52398,0.52398,Decreases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.27529,0.27529,Decreases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,4,tenure,56,-0.201611,0.201611,Decreases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,5,TechSupport_No,No (0),-0.200077,0.200077,Decreases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.14627,0.14627,Decreases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,7,OnlineSecurity_No,Yes (1),0.137305,0.137305,Increases churn risk
+5893-PYOLZ,0.086594,0,No,0.621454,8,TotalCharges,4534.45,-0.136126,0.136126,Decreases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,1,IsMonthToMonth,No (0),-0.664278,0.664278,Decreases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,2,MonthlyCharges,100.90,0.356421,0.356421,Increases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,3,tenure,55,-0.283956,0.283956,Decreases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.26,0.26,Decreases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,5,InternetService_Fiber optic,Yes (1),0.236748,0.236748,Increases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,6,PaymentMethod_Mailed check,Yes (1),-0.203543,0.203543,Decreases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,7,TotalCharges,5552.05,-0.169083,0.169083,Decreases churn risk
+7879-CGSFV,0.25625,0,No,0.621454,8,HasLongTermContract,No (0),0.163732,0.163732,Increases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,1,IsMonthToMonth,No (0),-0.700668,0.700668,Decreases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,2,MonthlyCharges,20.30,-0.302694,0.302694,Decreases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,3,PaperlessBilling_Yes,No (0),-0.276936,0.276936,Decreases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.223027,0.223027,Decreases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,5,InternetService_Fiber optic,No (0),-0.21539,0.21539,Decreases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,6,TechSupport_No,No (0),-0.212259,0.212259,Decreases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,7,HasLongTermContract,No (0),0.198057,0.198057,Increases churn risk
+3125-RAHBV,0.039275,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.1612,0.1612,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,1,tenure,72,-1.075763,1.075763,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,2,IsMonthToMonth,No (0),-0.688661,0.688661,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,3,HasLongTermContract,Yes (1),-0.510012,0.510012,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,4,MonthlyCharges,25.25,-0.316285,0.316285,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,5,InternetService_Fiber optic,No (0),-0.257481,0.257481,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,6,OnlineSecurity_No,No (0),-0.229219,0.229219,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,7,TechSupport_No,No (0),-0.2038,0.2038,Decreases churn risk
+1926-QUZNN,0.016441,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.195593,0.195593,Decreases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.811283,0.811283,Decreases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,2,IsMonthToMonth,No (0),-0.552516,0.552516,Decreases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,3,MonthlyCharges,108.65,0.41046,0.41046,Increases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,4,InternetService_Fiber optic,Yes (1),0.252381,0.252381,Increases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.245235,0.245235,Increases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,6,PaperlessBilling_Yes,No (0),-0.223425,0.223425,Decreases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,7,TechSupport_No,No (0),-0.183616,0.183616,Decreases churn risk
+2001-MCUUW,0.250299,0,No,0.621454,8,tenure,46,-0.140327,0.140327,Decreases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,1,TenureGroup_0-12m,Yes (1),0.25073,0.25073,Increases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.247278,0.247278,Increases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,3,MonthlyCharges,85.95,0.240882,0.240882,Increases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,4,tenure,6,0.237375,0.237375,Increases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,5,InternetService_Fiber optic,Yes (1),0.224177,0.224177,Increases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,6,PaperlessBilling_Yes,Yes (1),0.169706,0.169706,Increases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.149932,0.149932,Increases churn risk
+8132-YPVBX,0.824943,1,Yes,0.621454,8,OnlineSecurity_No,Yes (1),0.140894,0.140894,Increases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,1,tenure,67,-0.654895,0.654895,Decreases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,2,MonthlyCharges,101.40,0.343483,0.343483,Increases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,3,IsMonthToMonth,Yes (1),0.339475,0.339475,Increases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,4,InternetService_Fiber optic,Yes (1),0.211299,0.211299,Increases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,5,PaymentMethod_Electronic check,No (0),-0.173254,0.173254,Decreases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,6,TechSupport_No,Yes (1),0.170129,0.170129,Increases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,7,TotalCharges,6841.05,-0.15348,0.15348,Decreases churn risk
+2452-KDRRH,0.686204,1,Yes,0.621454,8,HasLongTermContract,No (0),0.139215,0.139215,Increases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,1,IsMonthToMonth,Yes (1),0.436982,0.436982,Increases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,2,MonthlyCharges,19.60,-0.336026,0.336026,Decreases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,3,tenure,3,0.310526,0.310526,Increases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,4,TotalCharges,55.25,0.261691,0.261691,Increases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,5,InternetService_Fiber optic,No (0),-0.261452,0.261452,Decreases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,6,TechSupport_No,No (0),-0.23752,0.23752,Decreases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.218936,0.218936,Decreases churn risk
+6184-DYUOB,0.405397,0,No,0.621454,8,TenureGroup_0-12m,Yes (1),0.180272,0.180272,Increases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,1,IsMonthToMonth,No (0),-0.633433,0.633433,Decreases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.305409,0.305409,Decreases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,3,TechSupport_No,No (0),-0.257299,0.257299,Decreases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,4,HasLongTermContract,No (0),0.175379,0.175379,Increases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,5,OnlineSecurity_No,Yes (1),0.172427,0.172427,Increases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.171631,0.171631,Decreases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,7,PaperlessBilling_Yes,Yes (1),0.164916,0.164916,Increases churn risk
+8970-ANWXO,0.263513,0,No,0.621454,8,TenureGroup_0-12m,No (0),-0.131684,0.131684,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.79953,0.79953,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,2,IsMonthToMonth,No (0),-0.460688,0.460688,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.254825,0.254825,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,4,TechSupport_No,No (0),-0.162864,0.162864,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,5,OnlineSecurity_No,No (0),-0.138928,0.138928,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.137884,0.137884,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,7,InternetService_DSL,Yes (1),-0.121061,0.121061,Decreases churn risk
+5751-USDBL,0.069713,0,No,0.621454,8,MonthlyCharges,81.00,0.116983,0.116983,Increases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,1,IsMonthToMonth,No (0),-0.680846,0.680846,Decreases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,2,HasLongTermContract,Yes (1),-0.647895,0.647895,Decreases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,3,tenure,67,-0.624986,0.624986,Decreases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,4,MonthlyCharges,24.90,-0.301001,0.301001,Decreases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,5,InternetService_Fiber optic,No (0),-0.254404,0.254404,Decreases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,6,OnlineSecurity_No,No (0),-0.207152,0.207152,Decreases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.194316,0.194316,Decreases churn risk
+3967-VQOGC,0.019822,0,No,0.621454,8,TechSupport_No,No (0),-0.192974,0.192974,Decreases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,1,IsMonthToMonth,No (0),-0.628881,0.628881,Decreases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,2,MonthlyCharges,19.85,-0.361298,0.361298,Decreases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.226306,0.226306,Decreases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.220796,0.220796,Decreases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,5,PaperlessBilling_Yes,No (0),-0.21806,0.21806,Decreases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,6,HasLongTermContract,No (0),0.206849,0.206849,Increases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,7,TechSupport_No,No (0),-0.203186,0.203186,Decreases churn risk
+4962-CHQPW,0.033329,0,No,0.621454,8,tenure,29,-0.155271,0.155271,Decreases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,1,MonthlyCharges,98.10,0.452725,0.452725,Increases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.329725,0.329725,Increases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,3,InternetService_Fiber optic,Yes (1),0.219731,0.219731,Increases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,4,PaymentMethod_Electronic check,No (0),-0.15959,0.15959,Decreases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,5,TenureGroup_0-12m,No (0),-0.15784,0.15784,Decreases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,6,TechSupport_No,Yes (1),0.154152,0.154152,Increases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,7,PaperlessBilling_Yes,Yes (1),0.143073,0.143073,Increases churn risk
+2665-NPTGL,0.818556,1,Yes,0.621454,8,HasLongTermContract,No (0),0.136932,0.136932,Increases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,1,MonthlyCharges,98.85,0.387497,0.387497,Increases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.281275,0.281275,Increases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,3,tenure,46,-0.261384,0.261384,Decreases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,4,InternetService_Fiber optic,Yes (1),0.213598,0.213598,Increases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,5,PaymentMethod_Electronic check,Yes (1),0.209686,0.209686,Increases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,6,TechSupport_No,Yes (1),0.153242,0.153242,Increases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,7,TenureGroup_0-12m,No (0),-0.14191,0.14191,Decreases churn risk
+1751-NCDLI,0.833676,1,Yes,0.621454,8,OnlineSecurity_No,Yes (1),0.139659,0.139659,Increases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.779476,0.779476,Decreases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,2,IsMonthToMonth,No (0),-0.655266,0.655266,Decreases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,3,tenure,60,-0.443431,0.443431,Decreases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,4,MonthlyCharges,104.70,0.348489,0.348489,Increases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,5,PaperlessBilling_Yes,No (0),-0.307442,0.307442,Decreases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,6,PaymentMethod_Electronic check,Yes (1),0.281921,0.281921,Increases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,7,InternetService_Fiber optic,Yes (1),0.243841,0.243841,Increases churn risk
+2001-EWBQU,0.259186,0,No,0.621454,8,OnlineSecurity_No,Yes (1),0.136872,0.136872,Increases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,1,tenure,69,-0.651482,0.651482,Decreases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,2,IsMonthToMonth,No (0),-0.642271,0.642271,Decreases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,3,HasLongTermContract,Yes (1),-0.641821,0.641821,Decreases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,4,MonthlyCharges,19.90,-0.326758,0.326758,Decreases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,5,PaperlessBilling_Yes,No (0),-0.231355,0.231355,Decreases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,6,InternetService_Fiber optic,No (0),-0.215676,0.215676,Decreases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,7,OnlineSecurity_No,No (0),-0.196255,0.196255,Decreases churn risk
+6345-FZOQH,0.013128,0,No,0.621454,8,PaymentMethod_Electronic check,No (0),-0.184656,0.184656,Decreases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,1,InternetService_Fiber optic,No (0),-0.308087,0.308087,Decreases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,2,tenure,5,0.306534,0.306534,Increases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,3,IsMonthToMonth,Yes (1),0.256117,0.256117,Increases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,4,MonthlyCharges,64.00,-0.2313,0.2313,Decreases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,5,TenureGroup_0-12m,Yes (1),0.207107,0.207107,Increases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,6,PaymentMethod_Electronic check,Yes (1),0.198512,0.198512,Increases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,7,PaperlessBilling_Yes,Yes (1),0.194171,0.194171,Increases churn risk
+2041-JIJCI,0.752564,1,Yes,0.621454,8,TechSupport_No,Yes (1),0.15308,0.15308,Increases churn risk
+4717-GHADL,0.108193,0,No,0.621454,1,HasLongTermContract,Yes (1),-0.751103,0.751103,Decreases churn risk
+4717-GHADL,0.108193,0,No,0.621454,2,IsMonthToMonth,No (0),-0.541299,0.541299,Decreases churn risk
+4717-GHADL,0.108193,0,No,0.621454,3,InternetService_Fiber optic,No (0),-0.289136,0.289136,Decreases churn risk
+4717-GHADL,0.108193,0,No,0.621454,4,TechSupport_No,No (0),-0.219831,0.219831,Decreases churn risk
+4717-GHADL,0.108193,0,No,0.621454,5,OnlineSecurity_No,Yes (1),0.160256,0.160256,Increases churn risk
+4717-GHADL,0.108193,0,No,0.621454,6,tenure,50,-0.158155,0.158155,Decreases churn risk
+4717-GHADL,0.108193,0,No,0.621454,7,PaymentMethod_Electronic check,No (0),-0.15114,0.15114,Decreases churn risk
+4717-GHADL,0.108193,0,No,0.621454,8,TotalCharges,4024.20,-0.150848,0.150848,Decreases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,1,tenure,1,0.840928,0.840928,Increases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.387494,0.387494,Increases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,3,TotalCharges,25.75,0.310511,0.310511,Increases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,4,InternetService_Fiber optic,No (0),-0.269996,0.269996,Decreases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,5,MonthlyCharges,25.75,-0.264431,0.264431,Decreases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,6,OnlineSecurity_No,No (0),-0.247108,0.247108,Decreases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,7,TechSupport_No,No (0),-0.23601,0.23601,Decreases churn risk
+2692-PFYTJ,0.652259,1,Yes,0.621454,8,TenureGroup_0-12m,Yes (1),0.195668,0.195668,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,1,IsMonthToMonth,Yes (1),0.237572,0.237572,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,2,InternetService_Fiber optic,Yes (1),0.218097,0.218097,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,3,PaymentMethod_Electronic check,Yes (1),0.216332,0.216332,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,4,TenureGroup_0-12m,Yes (1),0.194649,0.194649,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,5,PaperlessBilling_Yes,Yes (1),0.149986,0.149986,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,6,OnlineSecurity_No,Yes (1),0.136504,0.136504,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.13459,0.13459,Increases churn risk
+2482-CZGBB,0.73663,1,Yes,0.621454,8,MonthlyCharges,70.00,-0.133772,0.133772,Decreases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,1,tenure,1,0.817391,0.817391,Increases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.313624,0.313624,Increases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,3,TotalCharges,50.45,0.283103,0.283103,Increases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,4,InternetService_Fiber optic,No (0),-0.254052,0.254052,Decreases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,5,PaperlessBilling_Yes,No (0),-0.252452,0.252452,Decreases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,6,TenureGroup_0-12m,Yes (1),0.215854,0.215854,Increases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,7,TechSupport_No,Yes (1),0.182393,0.182393,Increases churn risk
+7250-EQKIY,0.726801,1,Yes,0.621454,8,OnlineSecurity_No,Yes (1),0.178418,0.178418,Increases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,1,tenure,1,0.819815,0.819815,Increases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,2,IsMonthToMonth,Yes (1),0.287544,0.287544,Increases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,3,OnlineSecurity_No,No (0),-0.276393,0.276393,Decreases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,4,InternetService_Fiber optic,No (0),-0.266627,0.266627,Decreases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,5,TotalCharges,54.90,0.258116,0.258116,Increases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,6,PaperlessBilling_Yes,Yes (1),0.20109,0.20109,Increases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,7,MonthlyCharges,54.90,-0.190919,0.190919,Decreases churn risk
+3658-KIBGF,0.716279,1,Yes,0.621454,8,PaymentMethod_Electronic check,Yes (1),0.1806,0.1806,Increases churn risk
+3594-UVONA,0.167551,0,No,0.621454,1,IsMonthToMonth,No (0),-0.478575,0.478575,Decreases churn risk
+3594-UVONA,0.167551,0,No,0.621454,2,InternetService_Fiber optic,No (0),-0.317526,0.317526,Decreases churn risk
+3594-UVONA,0.167551,0,No,0.621454,3,HasLongTermContract,No (0),0.203392,0.203392,Increases churn risk
+3594-UVONA,0.167551,0,No,0.621454,4,OnlineSecurity_No,No (0),-0.201518,0.201518,Decreases churn risk
+3594-UVONA,0.167551,0,No,0.621454,5,TechSupport_No,No (0),-0.176356,0.176356,Decreases churn risk
+3594-UVONA,0.167551,0,No,0.621454,6,PaymentMethod_Electronic check,No (0),-0.176041,0.176041,Decreases churn risk
+3594-UVONA,0.167551,0,No,0.621454,7,tenure,35,-0.156956,0.156956,Decreases churn risk
+3594-UVONA,0.167551,0,No,0.621454,8,InternetService_DSL,Yes (1),-0.124888,0.124888,Decreases churn risk

@@ -1,0 +1,5 @@
+model_key,model_name,cv_accuracy,cv_precision,cv_recall,cv_f1,cv_roc_auc,cv_pr_auc,val_accuracy,val_precision,val_recall,val_f1,val_roc_auc,val_pr_auc,tuning_time_sec,refit_time_sec
+catboost,CatBoost,0.7544,0.525,0.7827,0.6281,0.8436,0.6619,0.7587,0.5308,0.7793,0.6314,0.8507,0.6729,72.6612,1.4477
+logistic_regression,Logistic Regression (Baseline),0.7506,0.5198,0.7927,0.6278,0.844,0.6599,0.7533,0.5237,0.7759,0.6253,0.8496,0.6717,2.5471,0.0714
+xgboost,XGBoost,0.761,0.5354,0.7592,0.6277,0.8366,0.6573,0.772,0.5498,0.7759,0.6436,0.8487,0.66,19.9542,0.4311
+random_forest,Random Forest,0.7675,0.5453,0.7501,0.631,0.8444,0.6612,0.7622,0.5373,0.7458,0.6246,0.8454,0.6566,48.5094,0.9904
